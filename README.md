@@ -1,62 +1,40 @@
-# Simi - Software Engineer · Fullstack & Systems · Backend, APIs, Databases
-## TL;DR
+## Sebastian Siminischi
 
-Build fast, reliable systems. Ship predictable APIs. Optimize compilers and low-level code. I work across the stack - from C++ performance kernels and VM/compiler experiments to backend services, databases and production APIs.
+Software engineer in Bucharest. I like systems work: wire protocols,
+compilers, and code where latency matters. At my day job I keep Informix
+systems behind thousands of post offices running and move them onto modern
+tooling.
 
-No buzzwords. No vanity. Just engineering that scales.
+### Projects
 
----
+**[orderbook-cpp](https://github.com/simichanga/orderbook-cpp)**: a limit
+order book in C++26. It replays a full Nasdaq TotalView-ITCH trading day
+(368 million messages, every book checked) at 2.4 million messages a second
+on one core. It has per-operation latency percentiles, three price-level
+layouts benchmarked against each other, and a lock-free SPSC queue.
 
-## What I build
+**[informix-odbc](https://github.com/simichanga/informix-odbc)**: an ODBC
+driver for IBM Informix, written from scratch in C++26. It speaks the
+undocumented SQLI wire protocol directly, which I worked out from recorded
+traffic, so it needs no Client SDK, just one shared library. The same
+protocol layer runs as a gRPC agent for Go.
 
-* **Robust backends & APIs** - production-grade, observable, and dependable.
-* **Databases & performance** - schema design, indexing, query tuning, migrations.
-* **Systems & tooling** - compilers, VMs, and performance-critical C++ components.
-* **Fullstack products** - wire up polished frontends to reliable backends when needed.
+**[backup-orchestration-platform](https://github.com/simichanga/backup-orchestration-platform)**:
+backup orchestration in Go on top of restic: scheduling, inventory,
+verification and retention, with plugins for PostgreSQL, filesystems and
+Informix.
 
----
+**[similang-py](https://github.com/simichanga/similang-py)**: a small
+statically typed language compiled to native code through LLVM. It has a
+JIT and native builds, keeps undefined behaviour out of the generated IR,
+and is differential-tested against a reference model of the language.
 
-## Skills & Tools
+### Mostly working in
 
-**Languages:** C++ · Python · JavaScript/TypeScript · Go · Java (legacy systems)
+C++, Go, Python, Java. Linux, CMake, Docker, GitHub Actions, LLVM,
+PostgreSQL, Informix, gRPC.
 
-**Web & Services:** Node.js · Express · REST · GraphQL · gRPC · Docker · Kubernetes (basics)
+### Contact
 
-**DB & Infra:** PostgreSQL · Redis · Informix (experience) · SQL tuning · Migrations
-
-**Systems & Low level:** LLVM · Compiler toolchains · Memory & cache-aware code · Profiling (perf, valgrind)
-
-**ML / Data:** PyTorch/TensorFlow basics · data pipelines · experimentation
-
----
-
-## Highlighted Projects
-
-* **similang-py** - toy language + interpreter/compiler experiments. Good entry point for my language/VM work.
-* **linear-algebra-libcpp** - high-performance linear algebra primitives in modern C++ (small, tested, performance-minded).
-* **n-body-simulator** - physics simulation showcasing accuracy and parallel performance.
-* **LightDiffraction** - optics simulation with numerical methods and visualization.
-* **brainfuck-translator** - compact translator and tooling; demonstrates compiler/translator chops.
-* **transport-problem** - algorithmic implementations and optimization work.
-
----
-
-## Run quick demos
-
-```bash
-# similang-py
-python -m venv .venv && source .venv/bin/activate
-pip install llvmlite
-python -m similang repl
-
-# linear-algebra-libcpp (example)
-mkdir build && cd build
-cmake .. && cmake --build . -- -j
-./tests/run_tests
-```
-
-* **Email:** [siminischi1234@gmail.com](mailto:siminischi1234@gmail.com)
-
-Currently empoyed, open on contracting for: compiler/systems experiments, mentoring, short collaborations on performance-critical code.
-
-<!-- updated: 0000-00-00T00:00:00Z -->
+[LinkedIn](https://www.linkedin.com/in/siminischiasebastian) or
+[siminischi1234@gmail.com](mailto:siminischi1234@gmail.com)
