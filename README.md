@@ -19,20 +19,28 @@ undocumented SQLI wire protocol directly, which I worked out from recorded
 traffic, so it needs no Client SDK, just one shared library. The same
 protocol layer runs as a gRPC agent for Go.
 
+**[waybill](https://github.com/simichanga/waybill)**: parcel tracking for a
+fictional postal carrier, in Java 25 and Spring Boot. Scans come in over
+RabbitMQ and are written in batched, deduplicated transactions, including
+scans that arrive before the item they belong to. Partitioned Postgres, a
+Redis cache that stays correct under concurrent writes, Keycloak sign-in,
+and integration tests against the real services in Testcontainers.
+
 **[backup-orchestration-platform](https://github.com/simichanga/backup-orchestration-platform)**:
 backup orchestration in Go on top of restic: scheduling, inventory,
-verification and retention, with plugins for PostgreSQL, filesystems and
-Informix.
+verification and retention, with plugins for PostgreSQL, MariaDB,
+filesystems and Informix. It runs daily backups in production.
 
 **[similang-py](https://github.com/simichanga/similang-py)**: a small
-statically typed language compiled to native code through LLVM. It has a
-JIT and native builds, keeps undefined behaviour out of the generated IR,
-and is differential-tested against a reference model of the language.
+statically typed language compiled to native code through LLVM, with
+generics, a standard library written in the language, DWARF debug info and
+a profile-guided optimiser whose benchmarks are published as measured,
+including where it does not help.
 
 ### Mostly working in
 
-C++, Go, Python, Java. Linux, CMake, Docker, GitHub Actions, LLVM,
-PostgreSQL, Informix, gRPC.
+C++, Java, Go, Python. Linux, CMake, Docker, GitHub Actions, LLVM,
+PostgreSQL, RabbitMQ, Redis, Informix, gRPC.
 
 ### Contact
 
